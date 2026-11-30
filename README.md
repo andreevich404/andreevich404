@@ -1,14 +1,8 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.png">
-  <img src="assets/profile-dark.png" alt="Иван Андреевич · @andreevich404 · Веб-разработка для EPIC RP" width="720">
+  <img src="assets/profile-dark.png" alt="Иван Андреевич · @andreevich404 · Веб-разработка" width="720">
 </picture>
-
-## EPIC RP
-
-EPIC RP — ролевой сервер в GTA V. Работаю над сайтом, вики и Discord-интеграциями проекта.
-
-[Сайт проекта](https://epic-gta.com/) · [Вики](https://epic-gta.com/wiki) · [GitHub](https://github.com/epic-gta5)
 
 ## Стек
 

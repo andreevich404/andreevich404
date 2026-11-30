@@ -1,21 +1,35 @@
-<img src="assets/profile-cover.webp" alt="404 на фоне синей трёхмерной ленты" width="900">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.png">
+  <img src="assets/profile-dark.png" alt="Иван Андреевич · @andreevich404 · Веб-разработка для EPIC RP" width="720">
+</picture>
 
-# Иван Андреевич
+## EPIC RP
 
-Делаю интерактивные веб-проекты на **Vue и TypeScript** и десктопные инструменты на **Python**.
+EPIC RP — ролевой сервер в GTA V. Работаю над сайтом, вики и Discord-интеграциями проекта.
 
-## Избранные проекты
+[Сайт проекта](https://epic-gta.com/) · [Вики](https://epic-gta.com/wiki) · [GitHub](https://github.com/epic-gta5)
 
-**[Поле чудес · 3D Edition](https://github.com/andreevich404/pole-chudes)**\
-Браузерная игра со словами, вращающимся 3D-барабаном и двумя соперниками-ботами.\
-`Vue 3` · `TypeScript` · `Three.js`
+## Стек
 
-**[Мем-лаб](https://github.com/andreevich404/meme-lab)**\
-Редактор мемов с перетаскиванием подписей, загрузкой своих изображений и экспортом в PNG.\
-`Vue 3` · `TypeScript` · `Tailwind CSS`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cdiscordjs%2Cpy%2Ckotlin%2Cgit&amp;perline=6&amp;theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cdiscordjs%2Cpy%2Ckotlin%2Cgit&amp;perline=6&amp;theme=light">
+  <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cdiscordjs%2Cpy%2Ckotlin%2Cgit&amp;perline=6&amp;theme=dark" alt="TypeScript, React, Next.js, Vue, Tailwind CSS, Vite, Node.js, Express, discord.js, Python, Kotlin, Git" width="332">
+</picture>
 
-**[Forest Plot Builder](https://github.com/andreevich404/forestPlot)**\
-Десктопное приложение для построения лесных диаграмм метаанализа из Excel и CSV.\
-`Python` · `CustomTkinter` · `Matplotlib`
+<details>
+<summary><strong>Подробнее о стеке</strong></summary>
 
-[Все публичные репозитории →](https://github.com/andreevich404?tab=repositories&type=public)
+- **Веб** — TypeScript, React, Next.js, Vue 3, Tailwind CSS, Vite, Three.js
+- **Сервер и интеграции** — Node.js, Express, discord.js
+- **Десктоп и мобильная разработка** — Python, CustomTkinter, Matplotlib, Kotlin
+- **Сборка и тесты** — Git, GitHub Actions, Vitest
+
+</details>
+
+## Мои проекты
+
+- [Поле чудес · 3D Edition](https://github.com/andreevich404/pole-chudes) — браузерная игра со словами и 3D-барабаном.
+- [Мем-лаб](https://github.com/andreevich404/meme-lab) — редактор мемов с перетаскиванием подписей и экспортом в PNG.
+- [Forest Plot Builder](https://github.com/andreevich404/forestPlot) — десктопное приложение для построения лесных диаграмм метаанализа из Excel и CSV.

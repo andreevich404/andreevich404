@@ -1,27 +1,34 @@
-# Иван Андреевич
-
-Веб-разработка
-
-## Стек
-
+<p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cdiscordjs%2Cpy%2Ckotlin%2Cgit&amp;perline=6&amp;theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cdiscordjs%2Cpy%2Ckotlin%2Cgit&amp;perline=6&amp;theme=light">
-  <img src="https://skillicons.dev/icons?i=ts%2Creact%2Cnextjs%2Cvue%2Ctailwind%2Cvite%2Cnodejs%2Cexpress%2Cdiscordjs%2Cpy%2Ckotlin%2Cgit&amp;perline=6&amp;theme=dark" alt="TypeScript, React, Next.js, Vue, Tailwind CSS, Vite, Node.js, Express, discord.js, Python, Kotlin, Git" width="332">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.png">
+  <img src="assets/profile-dark.png" alt="Ivan Andreevich — Full-Stack Developer" width="900">
 </picture>
+</p>
 
-<details>
-<summary><strong>Подробнее о стеке</strong></summary>
+I build web apps and APIs with TypeScript and Node.js, and use Python for desktop tools.
 
-- **Веб** — TypeScript, React, Next.js, Vue 3, Tailwind CSS, Vite, Three.js
-- **Сервер и интеграции** — Node.js, Express, discord.js
-- **Десктоп и мобильная разработка** — Python, CustomTkinter, Matplotlib, Kotlin
-- **Сборка и тесты** — Git, GitHub Actions, Vitest
+## Tech stack
 
-</details>
+<dl>
+  <dt><strong>Languages</strong></dt>
+  <dd>JavaScript, TypeScript, C#, C++, C, x86 assembly, Python, Java, Kotlin</dd>
+  <dt><strong>Frontend</strong></dt>
+  <dd>HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Vue, Vite, Three.js, Framer Motion, Anime.js</dd>
+  <dt><strong>Backend</strong></dt>
+  <dd>Node.js, Express, REST APIs, WebSockets</dd>
+  <dt><strong>Databases</strong></dt>
+  <dd>MySQL, SQLite, MongoDB, Redis, Prisma, Mongoose</dd>
+  <dt><strong>DevOps &amp; tooling</strong></dt>
+  <dd>Linux (Ubuntu, CentOS), Bash, Git, GitHub, GitHub Actions, Nginx, Docker, Docker Compose</dd>
+  <dt><strong>Testing &amp; design</strong></dt>
+  <dd>Vitest, Jest, Playwright, ESLint, Prettier, Figma</dd>
+  <dt><strong>Desktop, mobile &amp; hardware</strong></dt>
+  <dd>Kotlin, Android, Electron, React Native, Python, CustomTkinter, C++, Arduino</dd>
+</dl>
 
-## Мои проекты
+## Selected projects
 
-- [Поле чудес · 3D Edition](https://github.com/andreevich404/pole-chudes) — браузерная игра со словами и 3D-барабаном.
-- [Мем-лаб](https://github.com/andreevich404/meme-lab) — редактор мемов с перетаскиванием подписей и экспортом в PNG.
-- [Forest Plot Builder](https://github.com/andreevich404/forestPlot) — десктопное приложение для построения лесных диаграмм метаанализа из Excel и CSV.
+- [Wheel of Fortune · 3D Edition](https://github.com/andreevich404/pole-chudes) — a browser word game with an interactive 3D wheel.
+- [Meme Lab](https://github.com/andreevich404/meme-lab) — an image editor with draggable captions and PNG export.
+- [Forest Plot Builder](https://github.com/andreevich404/forestPlot) — a desktop tool for creating meta-analysis forest plots from Excel or CSV files.

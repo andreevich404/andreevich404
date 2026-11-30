@@ -4,6 +4,7 @@
   <img src="assets/cover.png" alt="Ivan Andreevich — Full-Stack Developer" width="840">
 </picture>
 </p>
+
 ## Tech stack
 
 <p>

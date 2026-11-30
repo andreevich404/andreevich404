@@ -1,8 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.png">
-  <img src="assets/profile-dark.png" alt="Иван Андреевич · @andreevich404 · Веб-разработка" width="720">
-</picture>
+# Иван Андреевич
+
+Веб-разработка
 
 ## Стек
 

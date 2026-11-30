@@ -4,9 +4,6 @@
   <img src="assets/cover.png" alt="Ivan Andreevich — Full-Stack Developer" width="840">
 </picture>
 </p>
-
-I build web apps with React and Vue, and backend services with Node.js.
-
 ## Tech stack
 
 <p>

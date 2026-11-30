@@ -12,23 +12,66 @@ I build web apps and APIs with TypeScript and Node.js, and use Python for deskto
 
 <dl>
   <dt><strong>Languages</strong></dt>
-  <dd>JavaScript, TypeScript, C#, C++, C, x86 assembly, Python, Java, Kotlin</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Ccs%2Ccpp%2Cc%2Cpy%2Cjava%2Ckotlin&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js%2Cts%2Ccs%2Ccpp%2Cc%2Cpy%2Cjava%2Ckotlin&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=js%2Cts%2Ccs%2Ccpp%2Cc%2Cpy%2Cjava%2Ckotlin&amp;theme=dark" alt="" width="261">
+    </picture>
+    <br>JavaScript, TypeScript, C#, C++, C, x86 assembly, Python, Java, Kotlin
+  </dd>
   <dt><strong>Frontend</strong></dt>
-  <dd>HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Vue, Vite, Three.js, Framer Motion, Anime.js</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Ctailwind%2Creact%2Cnextjs%2Cvue%2Cvite%2Cthreejs&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=html%2Ccss%2Ctailwind%2Creact%2Cnextjs%2Cvue%2Cvite%2Cthreejs&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=html%2Ccss%2Ctailwind%2Creact%2Cnextjs%2Cvue%2Cvite%2Cthreejs&amp;theme=dark" alt="" width="261">
+    </picture>
+    <br>HTML, CSS, Tailwind CSS, JavaScript, TypeScript, React, Next.js, Vue, Vite, Three.js, Framer Motion, Anime.js
+  </dd>
   <dt><strong>Backend</strong></dt>
-  <dd>Node.js, Express, REST APIs, WebSockets</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs%2Cexpress&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=nodejs%2Cexpress&amp;theme=dark" alt="" width="63">
+    </picture>
+    <br>Node.js, Express, REST APIs, WebSockets
+  </dd>
   <dt><strong>Databases</strong></dt>
-  <dd>MySQL, SQLite, MongoDB, Redis, Prisma, Mongoose</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite%2Cmongodb%2Credis%2Cprisma&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite%2Cmongodb%2Credis%2Cprisma&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=mysql%2Csqlite%2Cmongodb%2Credis%2Cprisma&amp;theme=dark" alt="" width="162">
+    </picture>
+    <br>MySQL, SQLite, MongoDB, Redis, Prisma, Mongoose
+  </dd>
   <dt><strong>DevOps &amp; tooling</strong></dt>
-  <dd>Linux (Ubuntu, CentOS), Bash, Git, GitHub, GitHub Actions, Nginx, Docker, Docker Compose</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux%2Cubuntu%2Cbash%2Cgit%2Cgithub%2Cgithubactions%2Cnginx%2Cdocker&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=linux%2Cubuntu%2Cbash%2Cgit%2Cgithub%2Cgithubactions%2Cnginx%2Cdocker&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=linux%2Cubuntu%2Cbash%2Cgit%2Cgithub%2Cgithubactions%2Cnginx%2Cdocker&amp;theme=dark" alt="" width="261">
+    </picture>
+    <br>Linux (Ubuntu, CentOS), Bash, Git, GitHub, GitHub Actions, Nginx, Docker, Docker Compose
+  </dd>
   <dt><strong>Testing &amp; design</strong></dt>
-  <dd>Vitest, Jest, Playwright, ESLint, Prettier, Figma</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vitest%2Cjest%2Cfigma&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=vitest%2Cjest%2Cfigma&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=vitest%2Cjest%2Cfigma&amp;theme=dark" alt="" width="96">
+    </picture>
+    <br>Vitest, Jest, Playwright, ESLint, Prettier, Figma
+  </dd>
   <dt><strong>Desktop, mobile &amp; hardware</strong></dt>
-  <dd>Kotlin, Android, Electron, React Native, Python, CustomTkinter, C++, Arduino</dd>
+  <dd>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=kotlin%2Celectron%2Creact%2Cpy%2Ccpp%2Carduino&amp;theme=dark">
+      <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=kotlin%2Celectron%2Creact%2Cpy%2Ccpp%2Carduino&amp;theme=light">
+      <img src="https://skillicons.dev/icons?i=kotlin%2Celectron%2Creact%2Cpy%2Ccpp%2Carduino&amp;theme=dark" alt="" width="195">
+    </picture>
+    <br>Kotlin, Android, Electron, React Native, Python, CustomTkinter, C++, Arduino
+  </dd>
 </dl>
-
-## Selected projects
-
-- [Wheel of Fortune · 3D Edition](https://github.com/andreevich404/pole-chudes) — a browser word game with an interactive 3D wheel.
-- [Meme Lab](https://github.com/andreevich404/meme-lab) — an image editor with draggable captions and PNG export.
-- [Forest Plot Builder](https://github.com/andreevich404/forestPlot) — a desktop tool for creating meta-analysis forest plots from Excel or CSV files.
